@@ -2,7 +2,8 @@ import React, { useState } from "react";
 import styles from "./Auth.module.css";
 import { useNavigate } from "react-router-dom";
 
-const API = "http://localhost:5000/api/auth";
+const baseUrl = import.meta.env.VITE_API_URL;
+const API = `${baseUrl}/api/auth`;
 
 export default function Auth() {
   const navigate = useNavigate();
