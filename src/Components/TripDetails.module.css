@@ -1,0 +1,300 @@
+.page {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ── State messages ─────────────────────────────────── */
+.stateMsg {
+  padding: 60px 40px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* ── Header ─────────────────────────────────────────── */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.backBtn {
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--muted);
+  border-radius: 6px;
+  padding: 7px 14px;
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition:
+    color 0.15s,
+    border-color 0.15s;
+  flex-shrink: 0;
+}
+
+.backBtn:hover {
+  color: var(--text);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.headerMeta {
+  flex: 1;
+}
+
+.headerMeta h1 {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--text);
+  margin: 0 0 3px;
+  letter-spacing: -0.3px;
+}
+
+.headerMeta p {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+  opacity: 0.7;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.btnOutline {
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--muted);
+  border-radius: 6px;
+  padding: 7px 16px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    color 0.15s,
+    border-color 0.15s;
+}
+
+.btnOutline:hover {
+  color: var(--text);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ── Body ───────────────────────────────────────────── */
+.body {
+  padding: 32px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 860px;
+}
+
+/* ── Section ────────────────────────────────────────── */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sectionTitle {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  opacity: 0.6;
+  margin: 0;
+}
+
+/* ── Card ───────────────────────────────────────────── */
+.card {
+  background: var(--card);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+/* ── Day header ─────────────────────────────────────── */
+.dayHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.dayBadge {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--primary);
+  background: rgba(37, 99, 235, 0.1);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  padding: 3px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.dayTheme {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+  margin: 0;
+}
+
+/* ── Activities ─────────────────────────────────────── */
+.activities {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.activity {
+  display: flex;
+  gap: 20px;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.activity:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.activityTime {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--muted);
+  opacity: 0.6;
+  white-space: nowrap;
+  padding-top: 2px;
+  min-width: 64px;
+}
+
+.activityContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.activityTitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+  margin: 0 0 6px;
+}
+
+.activityDesc {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.6;
+  opacity: 0.8;
+}
+
+.activityImg {
+  width: 100%;
+  max-width: 340px;
+  border-radius: 8px;
+  margin-top: 12px;
+  display: block;
+  opacity: 0.9;
+}
+
+/* ── Budget ─────────────────────────────────────────── */
+.budgetGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.budgetRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.budgetLabel {
+  font-size: 13px;
+  color: var(--muted);
+  opacity: 0.8;
+}
+
+.budgetVal {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.budgetTotal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0 0;
+  margin-top: 4px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* ── Hotels ─────────────────────────────────────────── */
+.hotelGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.hotelCard {
+  background: var(--card);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color 0.15s;
+}
+
+.hotelCard:hover {
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.hotelImg {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+.hotelInfo {
+  padding: 16px;
+}
+
+.hotelName {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+  margin: 0 0 4px;
+}
+
+.hotelArea {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0 0 10px;
+  opacity: 0.7;
+}
+
+.hotelPrice {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--primary);
+  background: rgba(37, 99, 235, 0.1);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  padding: 3px 8px;
+  border-radius: 4px;
+}

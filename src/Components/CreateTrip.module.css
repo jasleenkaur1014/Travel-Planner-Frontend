@@ -1,0 +1,157 @@
+.page {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 700px;
+
+  background: var(--card);
+  border-radius: 20px;
+
+  padding: 32px;
+
+  box-shadow: var(--shadow);
+}
+
+.card h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--primary);
+}
+
+.card label {
+  display: block;
+  margin-bottom: 8px;
+  margin-top: 20px;
+
+  font-weight: 600;
+}
+
+.input {
+  width: 100%;
+  padding: 14px;
+
+  border-radius: 12px;
+  border: 1px solid rgba(128, 128, 128, 0.2);
+
+  background: var(--bg);
+  color: var(--text);
+
+  outline: none;
+  box-sizing: border-box;
+}
+
+.input::placeholder {
+  color: var(--muted);
+}
+
+.input:focus {
+  border-color: var(--primary);
+}
+
+.budgetGroup {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.budgetGroup button {
+  flex: 1;
+
+  padding: 12px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: var(--bg);
+  color: var(--text);
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.budgetGroup button:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  margin-top: 10px;
+}
+
+.interests button {
+  padding: 10px 16px;
+
+  border: none;
+  border-radius: 999px;
+
+  background: var(--bg);
+  color: var(--text);
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.interests button:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.generateBtn {
+  width: 100%;
+  margin-top: 30px;
+
+  padding: 16px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: var(--primary);
+  color: white;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.generateBtn:hover {
+  opacity: 0.9;
+}
+
+.features {
+  margin-top: 25px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.features p {
+  margin: 0;
+}
+
+.active {
+  background: var(--primary) !important;
+  color: white !important;
+}
