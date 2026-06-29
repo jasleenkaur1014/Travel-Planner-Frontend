@@ -3,7 +3,7 @@ import styles from "./Auth.module.css";
 import { useNavigate } from "react-router-dom";
 
 const baseUrl = import.meta.env.VITE_API_URL;
-const API = `${baseUrl}/api/auth`;
+const API = `${baseUrl}/auth`;
 
 export default function Auth() {
   const navigate = useNavigate();
